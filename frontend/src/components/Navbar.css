@@ -1,0 +1,15 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(202, 204, 206);
+    font-size: xx-large;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    width: 225vh;
+   
+}
+
+
+.navbar a:hover{
+    color: aquamarine;
+}
